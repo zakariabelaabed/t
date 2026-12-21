@@ -1,1 +1,1 @@
-print("from teammate")
+print("teammate 2")
